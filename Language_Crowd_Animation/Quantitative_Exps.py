@@ -12,15 +12,16 @@ from transformers import CLIPTextModel, CLIPTokenizer
 from diffusers import UNet2DConditionModel
 from diffusers import DDPMScheduler
 
-from Generation_Pipelines import SgDistr_Generation_Pipeline
-from Generation_Pipelines import Field_Generation_Pipeline
+from .Generation_Pipelines import SgDistr_Generation_Pipeline
+from .Generation_Pipelines import Field_Generation_Pipeline
+import sys
+sys.path.append("..")
 from Utils import *
-
 from Simulators.Field_Env import Field_Env
 from Simulators.Field_Generators.Base_Field import Base_Field
 from Simulators.ORCA_Env import ORCA_Env, AGNET_PARAM_DEFAULT, AGENT_SETTING_DEFAULT
 
-from Scenario_Generator import Scenario_Generator
+from .Scenario_Generator import Scenario_Generator
 
 from dtaidistance import dtw, dtw_ndim
 

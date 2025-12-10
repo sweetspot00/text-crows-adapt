@@ -1,3 +1,5 @@
+import pyglet
+pyglet.options["headless"] = True 
 import pyglet.window.key
 
 from Simulators.ORCA_Env import *

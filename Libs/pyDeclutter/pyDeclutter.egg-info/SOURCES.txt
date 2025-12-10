@@ -1,0 +1,6 @@
+setup.py
+pyDeclutter.egg-info/PKG-INFO
+pyDeclutter.egg-info/SOURCES.txt
+pyDeclutter.egg-info/dependency_links.txt
+pyDeclutter.egg-info/not-zip-safe
+pyDeclutter.egg-info/top_level.txt

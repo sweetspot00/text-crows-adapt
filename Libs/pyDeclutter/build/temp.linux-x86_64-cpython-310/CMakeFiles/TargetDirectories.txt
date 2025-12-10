@@ -1,0 +1,10 @@
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/CMakeFiles/Declutter.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/CMakeFiles/mainDebugPolygon2D.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/CMakeFiles/mainDebugEnvironment2D.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/CMakeFiles/mainDebugEnvironmentDir2D.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/CMakeFiles/mainDebugEnvironmentSample2D.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/CMakeFiles/pyDeclutter.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/CMakeFiles/edit_cache.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/CMakeFiles/rebuild_cache.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/pybind11/CMakeFiles/edit_cache.dir
+/home/niwc/text-crows-adapt/Libs/pyDeclutter/build/temp.linux-x86_64-cpython-310/pybind11/CMakeFiles/rebuild_cache.dir
