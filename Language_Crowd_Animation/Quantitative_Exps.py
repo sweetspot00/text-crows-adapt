@@ -35,7 +35,8 @@ class Quantitative_Exp_Config:
     data_scale = 1.0
 
     # 2d sim
-    visual = True
+    # visual = True
+    visual = False
     warm_up_steps = 20
     agent_radius = 5
     agent_prefV = 4
@@ -350,7 +351,7 @@ def main(config_exp, config_sgdistr, config_field):
                 # input text
                 input_prompts = copy.deepcopy(gt_group_descriptions)
                 if config_exp.use_complete_text:
-                    from Behavior_Descriptor import Behavior_Descriptor
+                    from .Behavior_Descriptor import Behavior_Descriptor
                     drop_out_ps = {"action_loc": 0, "obj_loc": 0, "action_dir": 0}
                     BD_ = Behavior_Descriptor(snr_mid_scl=0.25, snr_inner_scl=0.66, global_adj_num=8,
                                               local_adj_num=8, dir_adj_num=8, drop_out_ps=copy.deepcopy(drop_out_ps))

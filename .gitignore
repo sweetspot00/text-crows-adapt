@@ -1,3 +1,5 @@
 __pycache__/
 *.log
 .DS_Store
+Dataset/
+Models_Server_ForTest/
